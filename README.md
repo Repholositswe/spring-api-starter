@@ -1,19 +1,31 @@
-# The Ultimate Spring Boot Course
 
-This repository contains the starter project for Part 2 of my Spring Boot course:
+# 🛒 Spring Boot Store API
 
-[https://codewithmosh.com/p/spring-boot-building-apis](https://codewithmosh.com/p/spring-boot-building-apis)
+This project was built by following **Mosh Hamedani’s Spring Boot course**. I implemented the features myself to practice building **REST APIs** for an e-commerce platform using Spring Boot and MySQL.
 
-## About this Repository 
+---
 
-This project is based on the final project from Part 1 of the course, but I’ve cleaned it up and removed unnecessary playground code so we can focus on building APIs in Part 2.
+## 🚀 Features & Skills Practiced
 
-You’ll be cloning this repository and coding along with me as we extend the project.
+- Designed and built **RESTful API endpoints**  
+- Integrated **Spring Boot with MySQL** using JPA & Hibernate  
+- Mapped **Entities to DTOs** using MapStruct  
+- Hid sensitive data and structured JSON responses  
+- Tested APIs using **Postman**  
+- Applied **clean layered architecture** (Controller → Repository → Database)  
+- Learned backend development best practices and API design principles  
 
-To get started, clone the repository to your local machine:
+---
 
-```sh
-git clone https://github.com/mosh-hamedani/spring-api-starter
+## 🛠️ Technologies
 
-cd spring-api
-```
+- Java 17  
+- Spring Boot  
+- Spring Data JPA  
+- Hibernate  
+- MySQL  
+- MapStruct  
+- Lombok  
+- Postman  
+
+
